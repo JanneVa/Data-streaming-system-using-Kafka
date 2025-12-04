@@ -16,7 +16,7 @@ A comprehensive real-time data streaming system using Apache Kafka to simulate, 
 - [Monitoring and Visualization](#monitoring-and-visualization)
 - [Extending the System](#extending-the-system)
 
-## 🎯 Overview
+##  Overview
 
 This project implements a distributed event-driven architecture using Apache Kafka to:
 
@@ -26,7 +26,7 @@ This project implements a distributed event-driven architecture using Apache Kaf
 - **Visualize** data flows and metrics through Kafka UI
 - **Demonstrate** scalable streaming architecture patterns
 
-## 🏗️ Architecture
+##  Architecture
 
 ### System Components
 
@@ -56,13 +56,13 @@ This project implements a distributed event-driven architecture using Apache Kaf
 3. **Consumers** process events in real-time, calculating metrics and performing segmentation
 4. **Kafka UI** provides visualization of topics, partitions, and message flow
 
-## 📦 Prerequisites
+##  Prerequisites
 
 - **Docker** and **Docker Compose** (for Kafka infrastructure)
 - **Python 3.8+** (for producers and consumers)
 - **pip** or **conda** (for Python package management)
 
-## 🚀 Installation
+##  Installation
 
 ### Quick Setup (Automated)
 
@@ -152,7 +152,7 @@ Topics are auto-created, but you can explicitly create them:
 python src/create_topics.py
 ```
 
-## ⚙️ Configuration
+##  Configuration
 
 ### Environment Variables
 
@@ -170,7 +170,7 @@ All configuration is managed through the `.env` file:
 - `data/products.json`: Product catalog (8+ products)
 - `data/users.json`: User database with segmentation (region, customer type)
 
-## 💻 Usage
+##  Usage
 
 ### Start Kafka Infrastructure
 
