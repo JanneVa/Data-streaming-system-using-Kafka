@@ -1,0 +1,93 @@
+[
+  {
+    "user_id": "U001",
+    "name": "Alice Johnson",
+    "email": "alice.johnson@email.com",
+    "region": "North America",
+    "customer_type": "Premium",
+    "age": 32,
+    "registration_date": "2022-01-15"
+  },
+  {
+    "user_id": "U002",
+    "name": "Bob Smith",
+    "email": "bob.smith@email.com",
+    "region": "Europe",
+    "customer_type": "Standard",
+    "age": 28,
+    "registration_date": "2023-03-20"
+  },
+  {
+    "user_id": "U003",
+    "name": "Carol Williams",
+    "email": "carol.williams@email.com",
+    "region": "North America",
+    "customer_type": "Premium",
+    "age": 45,
+    "registration_date": "2021-11-10"
+  },
+  {
+    "user_id": "U004",
+    "name": "David Brown",
+    "email": "david.brown@email.com",
+    "region": "Asia Pacific",
+    "customer_type": "Standard",
+    "age": 35,
+    "registration_date": "2023-06-05"
+  },
+  {
+    "user_id": "U005",
+    "name": "Eva Martinez",
+    "email": "eva.martinez@email.com",
+    "region": "Europe",
+    "customer_type": "Premium",
+    "age": 29,
+    "registration_date": "2022-09-12"
+  },
+  {
+    "user_id": "U006",
+    "name": "Frank Lee",
+    "email": "frank.lee@email.com",
+    "region": "Asia Pacific",
+    "customer_type": "Standard",
+    "age": 41,
+    "registration_date": "2023-01-18"
+  },
+  {
+    "user_id": "U007",
+    "name": "Grace Taylor",
+    "email": "grace.taylor@email.com",
+    "region": "North America",
+    "customer_type": "Premium",
+    "age": 26,
+    "registration_date": "2023-08-22"
+  },
+  {
+    "user_id": "U008",
+    "name": "Henry Wilson",
+    "email": "henry.wilson@email.com",
+    "region": "Europe",
+    "customer_type": "Standard",
+    "age": 38,
+    "registration_date": "2022-05-30"
+  },
+  {
+    "user_id": "U009",
+    "name": "Iris Garcia",
+    "email": "iris.garcia@email.com",
+    "region": "Asia Pacific",
+    "customer_type": "Premium",
+    "age": 33,
+    "registration_date": "2021-12-08"
+  },
+  {
+    "user_id": "U010",
+    "name": "Jack Anderson",
+    "email": "jack.anderson@email.com",
+    "region": "North America",
+    "customer_type": "Standard",
+    "age": 31,
+    "registration_date": "2023-04-14"
+  }
+]
+

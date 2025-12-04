@@ -1,0 +1,67 @@
+[
+  {
+    "product_id": "P001",
+    "name": "Wireless Bluetooth Headphones",
+    "category": "Electronics",
+    "price": 79.99,
+    "brand": "TechSound",
+    "rating": 4.5
+  },
+  {
+    "product_id": "P002",
+    "name": "Smart Fitness Watch",
+    "category": "Wearables",
+    "price": 199.99,
+    "brand": "FitTech",
+    "rating": 4.7
+  },
+  {
+    "product_id": "P003",
+    "name": "Portable Laptop Stand",
+    "category": "Accessories",
+    "price": 34.99,
+    "brand": "ErgoDesk",
+    "rating": 4.3
+  },
+  {
+    "product_id": "P004",
+    "name": "Mechanical Gaming Keyboard",
+    "category": "Electronics",
+    "price": 129.99,
+    "brand": "GamePro",
+    "rating": 4.6
+  },
+  {
+    "product_id": "P005",
+    "name": "USB-C Hub Multiport Adapter",
+    "category": "Accessories",
+    "price": 45.99,
+    "brand": "ConnectPro",
+    "rating": 4.4
+  },
+  {
+    "product_id": "P006",
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 29.99,
+    "brand": "ClickTech",
+    "rating": 4.2
+  },
+  {
+    "product_id": "P007",
+    "name": "Laptop Backpack",
+    "category": "Accessories",
+    "price": 59.99,
+    "brand": "TravelGear",
+    "rating": 4.5
+  },
+  {
+    "product_id": "P008",
+    "name": "4K Webcam",
+    "category": "Electronics",
+    "price": 149.99,
+    "brand": "VideoPro",
+    "rating": 4.8
+  }
+]
+
